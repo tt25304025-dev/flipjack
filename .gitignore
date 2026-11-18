@@ -23,7 +23,6 @@ out/
 bin/
 
 # VS Code
-.vscode/
 
 # NetBeans
 nbproject/
@@ -42,3 +41,5 @@ Thumbs.db
 
 # Knowledge-graph output (no longer used here)
 graphify-out/
+config.bat
+node_modules
